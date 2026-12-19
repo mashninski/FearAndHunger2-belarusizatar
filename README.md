@@ -2,6 +2,8 @@
 
 Поўны неафіцыйны пераклад гульні **[Fear & Hunger 2: Termina](https://store.steampowered.com/app/2171440/)** на беларускую мову (афіцыйны правапіс, правілы 2008 г.). Перакладзены ўвесь тэкст (≈202 500 англійскіх слоў) і надпісы на частцы малюнкаў. Жорсткасць, мат і чорны гумар не змякчаліся. Ёсць і [пераклад першай Fear & Hunger](https://github.com/mashninski/FearAndHunger-belarusizatar) з тымі ж імёнамі і тэрмінамі.
 
+**Аўтар перакладу:** mashninski · Telegram: [t.me/mashninski](https://t.me/mashninski)
+
 **Версія перакладу:** 1.4 · **Гульня:** Steam build 10443051 (1.9.1), Windows · **[⬇️ Спампаваць](https://github.com/mashninski/FearAndHunger2-belarusizatar/releases/latest/download/FearAndHunger2_Belarusian_v1.4.zip)** (3,3 МБ)
 
 <br>
