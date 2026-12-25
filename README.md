@@ -4,7 +4,7 @@
 
 **Аўтар перакладу:** mashninski · Telegram: [t.me/mashninski](https://t.me/mashninski)
 
-**Версія перакладу:** 1.4 · **Гульня:** Steam build 10443051 (1.9.1), Windows · **[⬇️ Спампаваць](https://github.com/mashninski/FearAndHunger2-belarusizatar/releases/latest/download/FearAndHunger2_Belarusian_v1.4.zip)** (3,3 МБ)
+**Версія перакладу:** 1.5 · **Гульня:** Steam build 10443051 (1.9.1), Windows · **[⬇️ Спампаваць](https://github.com/mashninski/FearAndHunger2-belarusizatar/releases/latest/download/FearAndHunger2_Belarusian_v1.5.zip)** (3,3 МБ)
 
 <br>
 
